@@ -1,0 +1,2 @@
+podman pull nginx:trixie
+podman pull nginx:alpine
